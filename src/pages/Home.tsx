@@ -100,12 +100,13 @@ export default function Home({ setPage }: HomeProps) {
         justifyContent: 'center',
         overflow: 'hidden',
       }}>
-        {/* Background — Ken Burns zoom */}
+        {/* Background — Ken Burns zoom, dimmed so the hero text reads clearly */}
         <div className="hero-zoom" style={{
           position: 'absolute', inset: 0,
           backgroundImage: "url('/assets/hero-arrival-festive.webp')",
           backgroundSize: 'cover',
           backgroundPosition: 'center 20%',
+          filter: 'brightness(0.72)',
         }} />
         {/* Gradient overlay */}
         <div style={{
