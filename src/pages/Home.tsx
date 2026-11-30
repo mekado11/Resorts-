@@ -110,7 +110,7 @@ export default function Home({ setPage }: HomeProps) {
         {/* Gradient overlay */}
         <div style={{
           position: 'absolute', inset: 0,
-          background: 'linear-gradient(to top, rgba(13,27,42,0.88) 0%, rgba(13,27,42,0.42) 50%, rgba(13,27,42,0.12) 100%)',
+          background: 'linear-gradient(to top, rgba(13,27,42,0.72) 0%, rgba(13,27,42,0.28) 50%, rgba(13,27,42,0.04) 100%)',
         }} />
 
         {/* Hero text — staggered entrance */}
