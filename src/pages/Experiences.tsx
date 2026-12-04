@@ -103,6 +103,17 @@ const WORLDS: World[] = [
       { title: 'Eldorado NYE', detail: 'A black-tie countdown gala on 31 December — dinner by The Table, live performance, and fireworks at midnight. See Signature Events to RSVP.' },
     ],
   },
+  {
+    id: 'saudade',
+    name: 'The Saudade Suite',
+    tagline: 'Est. 1925 — somewhere between yesterday and forever. One suite. One in a million.',
+    img: 'saudade-suite.webp',
+    teasers: [
+      { title: 'The Year Is 1925', detail: 'A four-poster bed under drifting voile, a wind-up gramophone, a typewriter on the writing desk, a rotary telephone that reaches the concierge, and a claw-foot bath on checkerboard marble. Old world, kept alive inside the new one.' },
+      { title: 'Analogue Rituals', detail: 'Tea arrives on lace and silver. The evening news plays in black and white. Letters are written with ink and sealed with wax — and posted for you. A century softens around you, and time slows to match.' },
+      { title: 'One in a Million', detail: 'There is exactly one Saudade Suite, and it is never sold as an ordinary room. Stays are arranged by enquiry only — a night, an anniversary, a proposal, a story you want to tell for the rest of your life.' },
+    ],
+  },
 ];
 
 // ── Heart Icon SVG ─────────────────────────────────────────────────────────────
@@ -519,7 +530,7 @@ export default function Experiences({ setPage }: { setPage?: (p: string) => void
           <div style={{
             fontSize: '0.6rem', letterSpacing: '0.3em', textTransform: 'uppercase',
             color: 'var(--gold)', marginBottom: '0.65rem',
-          }}>Eight Worlds</div>
+          }}>Nine Worlds</div>
           <h1 style={{
             fontFamily: "'Cormorant Garamond', serif",
             fontSize: 'clamp(2.2rem, 5vw, 4rem)',
