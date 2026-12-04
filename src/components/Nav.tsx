@@ -66,7 +66,7 @@ const MENUS = {
     ],
     featured: {
       headline: 'Beyond the Ordinary',
-      sub: 'Eight worlds. Each one unforgettable.',
+      sub: 'Nine worlds. Each one unforgettable.',
       img: '/assets/hero-spa.jpg',
       cta: 'Explore Experiences',
       page: 'experiences',
